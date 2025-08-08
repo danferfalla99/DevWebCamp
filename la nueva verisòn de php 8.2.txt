@@ -1,0 +1,8 @@
+Si, actualmente la extensión PHP Inteliphense sin importar que versión de PHP tengas, es decir no aplica solo para 8.2, requiere que declares explicitamente las propiedades de la clase, por lo tanto es necesario declarar la visibilidad de nuestras variables, si bien es soportado sin ellas ya que al ser funciones públicas estas variables se generan implícitamente, por convención la extensión te lo exige.
+En cuanto generacion dinamica, php8.2 si exige que se utilice la directiva #[\AllowDynamicProperties] te toparas con ello más adelante cuando entres a ActiveRecord.
+<?php
+namespace Model;
+#[\AllowDynamicProperties] ese
+class ActiveRecord {
+
+Y también hay cambio de sintaxis en las variables interpoladas, en php8.2 pasa de ser ${variable} a {$variable} , ambas son válidas en versiones previas a 8.2 pero ya en esta versión ${variable} está descontinuada

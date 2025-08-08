@@ -1,0 +1,7 @@
+https://swiperjs.com/swiper-api 
+npm install webpack-stream
+npm install swiper 
+npm i -D css-loader style-loader
+https://leafletjs.com/
+chart
+https://www.chartjs.org/
